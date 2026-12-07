@@ -1,6 +1,6 @@
 cask "puml-editor" do
-  version "1.8.2"
-  sha256 "df976927c8a846eea71e41c18650f004e4ac8363ea7cf7d0b41e03513441c00e"
+  version "1.9"
+  sha256 "1c95e2ce1e984e43f9a5b83984a2afad2f0560d695a8414be8164273b8ba3c85"
 
   url "https://github.com/rkritchat/puml-editor-releases/releases/download/v#{version}/PumlEditor-#{version}.dmg"
   name "Puml Editor"
